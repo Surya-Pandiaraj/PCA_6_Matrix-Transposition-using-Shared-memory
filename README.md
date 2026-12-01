@@ -360,10 +360,11 @@ CHECK(cudaMemset(d_C, 0, nBytes));
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-09-04 104612.png>)
-![alt text](<Screenshot 2026-09-04 104634.png>)
-![alt text](<Screenshot 2026-09-04 104703.png>)
-![alt text](<Screenshot 2026-09-04 104723.png>)
+<img width="1892" height="242" alt="Screenshot 2026-09-04 104612" src="https://github.com/user-attachments/assets/284c364b-8379-4b91-9ddc-65b8790f9c7d" />
+<img width="971" height="582" alt="Screenshot 2026-09-04 104634" src="https://github.com/user-attachments/assets/ecc5f37c-1156-42ad-96c3-c6f2390a65be" />
+<img width="1866" height="242" alt="Screenshot 2026-09-04 104703" src="https://github.com/user-attachments/assets/fbfe425d-4312-4226-96c0-7a45d84ac5ef" />
+<img width="1702" height="575" alt="Screenshot 2026-09-04 104723" src="https://github.com/user-attachments/assets/d4c43251-6f0e-4e6b-a14e-414b3a1799ed" />
+
 
 ## RESULT:
 Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as 0.003139 sec .
